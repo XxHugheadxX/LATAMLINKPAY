@@ -1,0 +1,29 @@
+# Secretos y keys — NUNCA commitear
+.env
+.env.*
+!.env.example
+*.keypair.json
+**/keypairs/
+id.json
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Datos locales
+data/
+*.log
+
+# Rust/Anchor
+target/
+.anchor/
+
+# SO / editor
+.DS_Store
+Thumbs.db
+
+
+# Estado devnet local (regenerable)
+backend/devnet-state.json
+backend/.keys/
